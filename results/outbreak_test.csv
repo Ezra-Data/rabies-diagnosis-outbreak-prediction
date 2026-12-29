@@ -1,0 +1,8 @@
+,MAE,RMSE
+Model:Random Forest,1.544,2.561
+Model:Ridge,1.564,2.596
+Model:Poisson,1.527,2.616
+Baseline:overal average,1.664,2.639
+Baseline: ward average,1.587,2.669
+Baseline: moving average (3),1.722,2.835
+Baseline:repeat last value,1.936,3.313

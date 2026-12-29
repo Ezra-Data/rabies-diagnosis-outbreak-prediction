@@ -1,0 +1,6 @@
+,recall,precision,f1,specificity,accuracy,roc_auc
+Baseline (always suspicious),1.0,0.6366,0.7779,0.0,0.6366,0.5
+Logistic Regression,0.8736,0.8464,0.8598,0.7223,0.8186,0.8082
+Decision Tree,0.8736,0.8464,0.8598,0.7223,0.8186,0.8082
+Random Forest,0.8736,0.8464,0.8598,0.7223,0.8186,0.8082
+Gradient Boosting,0.8736,0.8464,0.8598,0.7223,0.8186,0.8064

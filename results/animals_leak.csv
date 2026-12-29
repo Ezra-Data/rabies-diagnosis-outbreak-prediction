@@ -1,0 +1,5 @@
+,recall,precision,f1,specificity,accuracy,roc_auc
+5 safe features,0.948,0.9083,0.9277,0.6257,0.8824,0.8022
+safe + ANIMAL_OUTCOME,0.9822,0.8886,0.9331,0.5187,0.8878,0.8155
+safe without LFT_result,0.9453,0.9092,0.9269,0.631,0.8813,0.8033
+only reason_for_report,1.0,0.7963,0.8866,0.0,0.7963,0.5596
