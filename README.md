@@ -4,7 +4,7 @@ This project uses machine learning to flag possible rabies cases in animals and 
 
 All seven models are written from scratch in NumPy and compared with simple baselines.
 
-**Read the report first:** [report/Ezra_Ogechi_DSAIL_Report.pdf](report/Ezra_Ogechi_DSAIL_Report.pdf) (3 pages).
+**Read the report first:** [report/Ezra_Ogechi_DSAIL_Report.pdf](report/Ezra_Ogechi_DSAIL_Report.pdf).
 
 ## Dataset
 
@@ -23,7 +23,7 @@ Keep all of these in the same folder. The notebook imports the model files, and 
 | `Logistic_Regression.py`, `Decision_Tree.py`, `Random_Forest.py`, `Gradient_Boosting.py`, `Poisson_Regression.py`, `Ridge_Regression.py` | The models, written from scratch |
 | `encoded_animals.csv`, `encoded_patients.csv`, `encoded_outbreak.csv` | The data |
 | `metadata.xlsx` | Explains each column and its codes |
-| `report/Ezra_Ogechi_DSAIL_Report.pdf` | The 3-page report |
+| `report/Ezra_Ogechi_DSAIL_Report.pdf` | The Full Project Report |
 | `requirements.txt` | Python libraries needed |
 | `saved_models/` | Trained models (`.pkl` files) |
 | `results/` | Result tables (CSV) |
